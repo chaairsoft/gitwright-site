@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="%BASE_URL%icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      try {
+        const saved = localStorage.getItem("gitwright-site-theme");
+        const dark = saved
+          ? saved === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.classList.add("dark");
+      } catch {}
+    </script>
+    <title>Gitwright — Git with a plan you can review</title>
+    <meta
+      name="description"
+      content="Describe the workflow you want, review every step, then run it on real git. An optional agent, a real Git client, and full GitHub Actions support."
+    />
+    <meta name="theme-color" content="#0b0b0f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Gitwright" />
+    <meta property="og:url" content="https://chaairsoft.github.io/gitwright-site/" />
+    <meta property="og:title" content="Gitwright — Git with a plan you can review" />
+    <meta
+      property="og:description"
+      content="Describe the workflow you want, review every step, then run it on real git."
+    />
+    <meta
+      property="og:image"
+      content="https://chaairsoft.github.io/gitwright-site/og.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Gitwright — Git with a plan you can review"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_AR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gitwright — Git with a plan you can review" />
+    <meta
+      name="twitter:description"
+      content="Describe the workflow you want, review every step, then run it on real git."
+    />
+    <meta
+      name="twitter:image"
+      content="https://chaairsoft.github.io/gitwright-site/og.png"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Gitwright",
+        "operatingSystem": "Linux, Windows, macOS",
+        "applicationCategory": "DeveloperApplication",
+        "description": "Git with a plan you can review: describe a workflow, review every step, then run it on real git.",
+        "url": "https://github.com/chaairsoft/gitwright",
+        "downloadUrl": "https://github.com/chaairsoft/gitwright/releases/latest",
+        "license": "https://opensource.org/licenses/MIT",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <meta name="color-scheme" content="light dark" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
