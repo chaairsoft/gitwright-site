@@ -40,7 +40,7 @@ const SHOTS = [
 ] as const;
 
 export function Screenshots() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const { theme } = useTheme();
 
   return (
@@ -51,7 +51,11 @@ export function Screenshots() {
         lead={t("shots.lead")}
       />
 
-      <Tabs defaultValue="changes" className="mt-8 flex flex-col items-center">
+      <Tabs
+        key={lang}
+        defaultValue={lang === "ar" ? "arabic" : "changes"}
+        className="mt-8 flex flex-col items-center"
+      >
         <TabsList>
           {SHOTS.map((shot) => (
             <TabsTrigger key={shot.value} value={shot.value}>

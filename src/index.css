@@ -122,12 +122,12 @@
   }
 
   html[lang="ar"] body {
-    font-family: "Noto Sans Arabic Variable", "Inter Variable", ui-sans-serif, sans-serif;
+    font-family: "Cairo Variable", "Inter Variable", ui-sans-serif, sans-serif;
     letter-spacing: 0;
   }
 
   html[lang="ar"] {
-    --font-sans: "Noto Sans Arabic Variable", "Inter Variable", ui-sans-serif, sans-serif;
+    --font-sans: "Cairo Variable", "Inter Variable", ui-sans-serif, sans-serif;
   }
 
   ::selection {
