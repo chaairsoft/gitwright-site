@@ -1,3 +1,5 @@
+export const APP_VERSION = "0.2.4";
+
 export const LINKS = {
   repo: "https://github.com/chaairsoft/gitwright",
   issues: "https://github.com/chaairsoft/gitwright/issues/new/choose",

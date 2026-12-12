@@ -12,7 +12,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { useI18n } from "@/lib/i18n";
-import { LINKS } from "@/lib/links";
+import { LINKS, APP_VERSION } from "@/lib/links";
 import { useTheme } from "@/lib/theme";
 
 const SECTIONS = [
@@ -72,7 +72,7 @@ export function Header() {
               Gitwright
             </span>
             <Badge variant="outline" className="hidden sm:inline-flex">
-              v0.2.4
+              v{APP_VERSION}
             </Badge>
           </a>
 
