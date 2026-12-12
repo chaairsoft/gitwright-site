@@ -48,7 +48,8 @@ For a domain such as `https://gitwright.dev/`:
 
 1. Set `SITE_BASE: /` in the workflow (or export `SITE_BASE=/` locally).
 2. Add `public/CNAME` containing the domain, for example `gitwright.dev`.
-3. Point the DNS records at GitHub Pages and enable **Enforce HTTPS**.
+3. Update `og:url`, `og:image` and `twitter:image` in `index.html` to the new URL.
+4. Point the DNS records at GitHub Pages and enable **Enforce HTTPS**.
 
 ## Structure
 
